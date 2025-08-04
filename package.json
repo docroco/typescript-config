@@ -1,0 +1,29 @@
+{
+  "name": "@docroco/typescript-config",
+  "version": "1.0.0",
+  "description": "Shared and reusable TypeScript configurations for various project types.",
+  "author": "",
+  "license": "MIT",
+  "files": [
+    "base.json",
+    "react.json",
+    "react-lib.json",
+    "nextjs.json",
+    "nestjs.json",
+    "nestjs-lib.json",
+    "node-lib.json"
+  ],
+  "keywords": [
+    "typescript",
+    "config",
+    "tsconfig",
+    "react",
+    "nextjs",
+    "nestjs",
+    "library"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "packageManager": "yarn@4.5.1"
+}
